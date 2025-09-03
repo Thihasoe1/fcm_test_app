@@ -4,7 +4,7 @@ this is flutter firbase cloud messaging for testing
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+This project is creating with flutter version ===> 3.27.0.
 
 A few resources to get you started if this is your first Flutter project:
 
